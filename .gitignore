@@ -3,3 +3,13 @@
 /reports
 /venv
 /__pycache__
+data/model/
+data/labelstudio/
+data/training/
+data/output/
+data/pages/
+data/raw/
+data/out/
+pages/
+parsers/
+*.safetensors
